@@ -1,0 +1,74 @@
+FIR-042/2026 | FIRST INFORMATION REPORT
+Police Station: Dharmavaram Town PS
+District: Anantapur
+Date of registration: 2026-01-09
+Time of registration: 19:05
+Crime: Gold chain snatching
+Location: Dharmavaram market road
+Offence: 304(2) BNS
+Complainant: Lakshmi Devi; w/o Srinivasulu; mobile: 9848123456; address: 4-8, Market Street, Dharmavaram
+This is a synthetic training record. All persons, numbers and events are fictional.STATEMENT OF COMPLAINANT
+Complainant: Lakshmi Devi; w/o Srinivasulu; mobile: 9848123456
+The complainant stated that she was walking home from the vegetable market at about 18:40.
+Two men on a white motorcycle approached from behind.
+The pillion rider snatched her gold chain and the riders escaped towards the old bus stand.
+The complainant reported that the chain weighed about 24 grams and had a Lakshmi pendant.
+The complainant sustained a minor abrasion on her neck.STATEMENT OF WITNESS
+Witness: Anitha Reddy; d/o Ram Reddy; mobile: 9701122334; address: Market Road
+The witness stated that she was recording a street interview when she saw the incident.
+The witness described the motorcycle as a white Apache RTR with a black seat cover.
+The witness stated that the pillion rider wore a red shirt and no helmet.
+The witness recorded a short video on her phone and handed a copy to the police.
+The video shows the motorcycle turning towards the old bus stand.SCENE OF CRIME REPORT
+Location: Dharmavaram market road
+Investigating officer: SI G. Mahaboob Basha; mobile: 9440123456
+The scene is a crowded market road with shops on both sides.
+The officer recorded a short skid mark near the vegetable cart.
+A gold chain clasp was recovered from the road and seized under memo SM-42/26.
+The market has three private cameras; footage was requested from two shops.VEHICLE DETAILS
+Vehicle: AP 39 KT 7788
+Make and model: TVS Apache RTR 160
+Colour: White
+The RTO record lists Ramesh @ Koti as the registered owner.
+The vehicle was reported as used in FIR-088/2026 and FIR-417/2026.
+The motorcycle was recovered from a service centre in Dharmavaram on 2026-01-20.PROPERTY AND INJURY
+Evidence: Gold chain with Lakshmi pendant, approximately 24 grams
+The complainant produced the purchase bill dated 2023-11-02.
+The medical officer recorded a superficial abrasion on the left side of the neck.
+The chain was not recovered from the accused at the time of arrest.
+The clasp recovered from the road was sent for forensic comparison.CCTV AND VIDEO ANALYSIS
+The investigating officer collected the witness video and two shop recordings.
+The video shows a white Apache RTR with two riders near the market at 18:37.
+The pillion rider is wearing a red shirt; the rider wears a dark helmet.
+The number plate is visible in the shop recording as AP 39 KT 7788.
+The footage was preserved with a hash value in the case file.SUSPECT IDENTIFICATION
+Suspect: Ramesh @ Koti; s/o Ramaiah; mobile: 9701234567
+Suspect: Mohammed Shaik @ Shaiku; s/o Nooruddeen; mobile: 9440199887
+The suspects were identified through the vehicle record and the witness video.
+The witness Anitha Reddy identified Ramesh @ Koti in a photo array on 2026-01-12.
+The investigating officer recorded that Shaiku is named in FIR-301/2026.CALL DETAIL RECORDS
+The investigating officer obtained CDRs for 9701234567 and 9440199887.
+The records show a call at 18:12 on 2026-01-09 between the two numbers.
+Both numbers were active near the Dharmavaram market tower at 18:30.
+The CDR also shows a call to 9866123456 at 19:10.
+The analysis is attached as CDR-42/2026.ARREST AND REMAND
+Suspect: Ramesh @ Koti; s/o Ramaiah
+Date and time of arrest: 2026-01-15 at 06:30
+Place of arrest: Dharmavaram old bus stand
+Suspect: Mohammed Shaik @ Shaiku; s/o Nooruddeen
+Date and time of arrest: 2026-01-15 at 09:45
+Place of arrest: Anantapur railway station
+Both accused were produced before the Judicial Magistrate, Dharmavaram, on 2026-01-15.
+The Magistrate remanded both to judicial custody for fourteen days.CASE DIARY
+2026-01-16: The gold chain bill was verified with the complainant.
+2026-01-18: The forensic report on the clasp was requested.
+2026-01-20: The motorcycle AP 39 KT 7788 was recovered from a service centre.
+2026-01-22: The service centre owner was examined.
+2026-01-25: The witness video was sent for enhancement.
+2026-01-28: The case diary records a possible link to FIR-088/2026.CHARGESHEET SUMMARY
+The chargesheet was filed before the Judicial Magistrate, Dharmavaram, on 2026-02-05.
+The accused are charged under 304(2) BNS for chain snatching.
+The prosecution relies on the witness video, the vehicle record and the CDR analysis.
+Related Case: FIR-088/2026
+The investigating officer recorded that the same motorcycle and suspect appear in FIR-088/2026.
+The case is marked for trial.

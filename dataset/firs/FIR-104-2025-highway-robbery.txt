@@ -1,0 +1,89 @@
+FIR-104/2025 | FIRST INFORMATION REPORT
+Police Station: Hindupur I Town PS
+District: Anantapur
+Date of registration: 2025-06-14
+Time of registration: 22:40
+Crime: Highway robbery
+Location: Gollapalli Cross, NH-44
+Offence: 309(4) BNS
+Complainant: K. Narayana; s/o Late Ramaiah; mobile: 9885012345; address: 12-4, Gollapalli village
+This is a synthetic training record. All persons, numbers and events are fictional.
+STATEMENT OF COMPLAINANT
+Complainant: K. Narayana; s/o Late Ramaiah; mobile: 9885012345
+The complainant stated that on 2025-06-14 at about 21:20 he was returning from Hindupur market on his motorcycle.
+Near Gollapalli Cross two men on a black motorcycle blocked the road.
+One rider showed a knife and demanded the bag kept in the complainant's carrier.
+The complainant stated that the pillion rider snatched the bag containing INR 140,000 in cash and two mobile phones.
+The complainant reported that the riders escaped towards Penukonda on NH-44.
+No injury was reported. The complainant gave a written statement in Telugu, translated and recorded by the station writer.
+STATEMENT OF WITNESS
+Witness: N. Arun; s/o Anjaneyulu; mobile: 9012345678; address: Gollapalli Cross
+The witness stated that he was closing his tea stall when he heard a shout near the highway.
+The witness saw two men on a black Bajaj Pulsar motorcycle.
+The witness heard one of the riders being called Suri by the other.
+The witness stated that the motorcycle carried a temporary rear plate and had a loud exhaust.
+The witness could not identify the pillion rider. He gave a written statement at 23:15.
+SCENE OF CRIME REPORT
+Location: Gollapalli Cross, NH-44
+Time: 21:15-21:30
+The scene is a four-lane highway intersection with a service road and an open culvert.
+Investigating officer: SI P. Ravi Kumar; mobile: 9440112233
+The officer recorded skid marks about nine metres long near the culvert.
+A broken plastic bag handle and a grocery receipt were seized from the road margin.
+No CCTV camera covers the exact point; a private camera at a fuel station 400 metres away was requested.
+The scene sketch was prepared in the presence of the witness N. Arun.
+VEHICLE DETAILS
+Vehicle: AP 02 AB 1234
+Make and model: Bajaj Pulsar 150
+Colour: Black
+The registration was obtained from the RTO database during the investigation.
+The registered owner is Suresh @ Suri, resident of 3-11, Old Town, Hindupur.
+The vehicle was reported as used in FIR-219/2025 and FIR-617/2026.
+The motorcycle was not recovered during the first week of investigation.
+PROPERTY STOLEN
+Evidence: Cash INR 140,000 and two mobile phones
+The complainant listed INR 140,000 in cash, one redmi handset and one keypad handset.
+The cash belonged to the complainant's shop daily collection.
+The handsets were described by IMEI in the complainant's written statement.
+No recovery was made at the time of the first information report.
+CALL DETAIL RECORDS
+The investigating officer requested call detail records for 9848011223 for 2025-06-13 to 2025-06-15.
+The records show a call at 20:58 from 9848011223 to 9701234567.
+Both numbers were active near the Hindupur I Town tower at 21:00.
+The records were obtained under a written request to the service provider.
+The analysis is attached as CDR-104/2025.
+SUSPECT IDENTIFICATION
+Suspect: Suresh @ Suri; s/o Venkatappa; mobile: 9848011223; address: 3-11, Old Town, Hindupur
+The suspect was identified through the vehicle registration and the witness statement.
+The witness N. Arun identified the suspect in a photo array on 2025-06-18.
+The identification memo records that the witness pointed to the sixth photograph.
+The suspect was not present at the identification proceedings.
+ARREST MEMO
+Suspect: Suresh @ Suri; s/o Venkatappa
+Date and time of arrest: 2025-06-19 at 06:20
+Place of arrest: Old Town bus stand, Hindupur
+Arresting officer: SI P. Ravi Kumar
+The arrest memo records that the suspect was informed of the grounds of arrest.
+The suspect was produced before the Judicial Magistrate, Hindupur, on 2025-06-19.
+No recovery was made from the suspect at the time of arrest.
+REMAND AND CUSTODY
+The Judicial Magistrate remanded the accused to judicial custody for fourteen days.
+The accused was lodged at Hindupur Sub-Jail and later transferred to Anantapur District Jail.
+Prisoner ID: PR-2025-0417
+The remand report records the offence under 309(4) BNS.
+The investigation officer requested police custody for two days; the request was allowed for one day.
+CASE DIARY
+2025-06-20: The investigating officer recorded the statements of the fuel station attendant.
+2025-06-22: The RTO response confirmed the registered owner of AP 02 AB 1234.
+2025-06-24: The CDR analysis was placed on file.
+2025-06-28: The complainant identified the stolen bag handle as his.
+2025-07-02: The case diary records that the motorcycle was still untraced.
+2025-07-08: The investigating officer requested a supplementary report on the suspect's other cases.
+CHARGESHEET SUMMARY
+The chargesheet was filed before the Judicial Magistrate, Hindupur, on 2025-07-15.
+The accused is charged under 309(4) BNS for robbery.
+The prosecution relies on the complainant's statement, the witness identification and the CDR.
+The motorcycle AP 02 AB 1234 is listed as a case property.
+Related Case: FIR-219/2025
+The investigating officer recorded that the same vehicle and suspect appear in FIR-219/2025.
+The case is marked for trial.

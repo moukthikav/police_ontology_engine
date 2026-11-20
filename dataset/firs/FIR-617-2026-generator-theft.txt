@@ -1,0 +1,74 @@
+FIR-617/2026 | FIRST INFORMATION REPORT
+Police Station: Penukonda PS
+District: Anantapur
+Date of registration: 2026-07-11
+Time of registration: 07:45
+Crime: Theft of generator
+Location: NH-44 service road, Penukonda
+Offence: 303(2) BNS
+Complainant: Meera Rao; d/o Mohan Rao; mobile: 9963011223; address: 7-2, Penukonda town
+This is a synthetic training record. All persons, numbers and events are fictional.STATEMENT OF COMPLAINANT
+Complainant: Meera Rao; d/o Mohan Rao; mobile: 9963011223
+The complainant stated that a diesel generator was kept in a locked storage shed behind the warehouse.
+On 2026-07-11 at about 06:30 the shed lock was found broken.
+The generator, a 5 KVA Kirloskar unit, was missing.
+The complainant estimated the value at INR 95,000.
+The complainant produced the purchase invoice and the warranty card.STATEMENT OF WITNESS
+Witness: N. Arun; s/o Anjaneyulu; mobile: 9012345678
+The witness stated that he was delivering tea to the warehouse at about 05:50.
+The witness saw a black Pulsar motorcycle near the service road.
+The rider was wearing a dark jacket and a full-face helmet.
+The witness heard a generator being dragged towards a vehicle.
+The witness noted the motorcycle's partial number as AP 02 AB.SCENE OF CRIME REPORT
+Location: NH-44 service road, Penukonda
+Investigating officer: SI K. Prasad; mobile: 9440199111
+The officer recorded that the shed's hasp was cut with a bolt-cutter.
+Drag marks led from the shed to the service road.
+A piece of black plastic and a broken generator wheel were recovered from the spot.
+The officer requested footage from the warehouse camera and the fuel station camera.VEHICLE DETAILS
+Vehicle: AP 02 AB 1234
+Make and model: Bajaj Pulsar 150
+Colour: Black
+The RTO record lists Suresh @ Suri as the registered owner.
+The same vehicle appears in FIR-104/2025 and FIR-219/2025.
+The vehicle was not recovered during this investigation.PROPERTY DETAILS
+Evidence: 5 KVA Kirloskar diesel generator
+The generator's serial number is recorded in the purchase invoice.
+The complainant produced the warranty card and the service record.
+The generator was not recovered at the time of the first information report.
+The estimated value is INR 95,000.CCTV ANALYSIS
+The warehouse camera recorded a black Pulsar near the service road at 05:42.
+The rider is wearing a dark jacket and a full-face helmet.
+A second person is seen near the shed at 05:47.
+The number plate is partially visible as AP 02 AB.
+The footage was preserved with a hash value.SUSPECT IDENTIFICATION
+Suspect: Suresh @ Suri; s/o Venkatappa; mobile: 9848011223
+Suspect: Md. Shake; s/o Nooruddin; mobile: 9440199887
+The suspects were identified through the vehicle record and the CCTV footage.
+The witness N. Arun identified the black Pulsar in a photograph.
+The investigating officer recorded that both suspects are named in FIR-219/2025.CALL DETAIL RECORDS
+The investigating officer obtained CDRs for 9848011223 and 9440199887.
+The records show three calls between the two numbers on 2026-07-10.
+Both numbers were active near the Penukonda tower at 05:30 and 06:15.
+The CDR also shows a call to 9701234567 at 06:30.
+The analysis is attached as CDR-617/2026.ARREST AND REMAND
+Suspect: Suresh @ Suri; s/o Venkatappa
+Date and time of arrest: 2026-07-18 at 06:00
+Place of arrest: Penukonda bus stand
+Suspect: Md. Shake; s/o Nooruddin
+Date and time of arrest: 2026-07-18 at 08:20
+Place of arrest: Dharmavaram old market
+Both accused were produced before the Judicial Magistrate, Penukonda, on 2026-07-18.
+The Magistrate remanded both to judicial custody for fourteen days.CASE DIARY
+2026-07-19: The generator invoice and serial number were verified.
+2026-07-21: The CCTV footage was sent for enhancement.
+2026-07-23: The bolt-cutter cut marks were compared with FIR-219/2025.
+2026-07-25: The witness N. Arun was examined again.
+2026-07-28: The CDR analysis was placed on file.
+2026-08-01: The case diary records a possible link to FIR-219/2025.CHARGESHEET SUMMARY
+The chargesheet was filed before the Judicial Magistrate, Penukonda, on 2026-08-08.
+The accused are charged under 303(2) BNS for theft.
+The prosecution relies on the CCTV footage, the vehicle record and the CDR analysis.
+Related Case: FIR-219/2025
+The investigating officer recorded that the same vehicle, suspects and bolt-cutter method appear in FIR-219/2025.
+The case is marked for trial.

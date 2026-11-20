@@ -1,0 +1,315 @@
+{
+  "profiles": [
+    {
+      "platform": "Instagram",
+      "handle": "@suri_nightrider",
+      "display_name": "Suri",
+      "owner_name": "Suresh @ Suri",
+      "phone": "9848011223",
+      "email": "suri.nightrider@example.com",
+      "created_at": "2023-04-11",
+      "posts": [
+        {
+          "posted_at": "2025-06-10T20:15:00+05:30",
+          "text": "Night ride to Gollapalli. The Pulsar is running smooth. #NH44",
+          "location_tag": "Gollapalli Cross, NH-44",
+          "vehicles": ["AP 02 AB 1234"],
+          "url": "https://social.example/@suri_nightrider/p/1001"
+        },
+        {
+          "posted_at": "2025-07-28T22:40:00+05:30",
+          "text": "New stock arriving this week. DM for details.",
+          "location_tag": "Old Town, Hindupur",
+          "mentions": ["Ramesh @ Koti"],
+          "url": "https://social.example/@suri_nightrider/p/1002"
+        },
+        {
+          "posted_at": "2025-08-01T23:05:00+05:30",
+          "text": "Late night run. No questions.",
+          "location_tag": "Penukonda service road",
+          "vehicles": ["AP 02 AB 1234"],
+          "url": "https://social.example/@suri_nightrider/p/1003"
+        },
+        {
+          "posted_at": "2025-08-12T18:20:00+05:30",
+          "text": "Missed the ride. Back soon.",
+          "location_tag": "Hindupur",
+          "url": "https://social.example/@suri_nightrider/p/1004"
+        },
+        {
+          "posted_at": "2025-12-30T21:10:00+05:30",
+          "text": "Year end party at the farmhouse. Old friends only.",
+          "location_tag": "Gollapalli village",
+          "mentions": ["Ramesh @ Koti", "Venkatesh @ Venky"],
+          "url": "https://social.example/@suri_nightrider/p/1005"
+        },
+        {
+          "posted_at": "2026-04-18T22:55:00+05:30",
+          "text": "Loading up for the weekend.",
+          "location_tag": "Gollapalli Cross, NH-44",
+          "vehicles": ["AP 02 AB 1234"],
+          "url": "https://social.example/@suri_nightrider/p/1006"
+        },
+        {
+          "posted_at": "2026-05-02T09:30:00+05:30",
+          "text": "New number, same rider.",
+          "location_tag": "Hindupur",
+          "url": "https://social.example/@suri_nightrider/p/1007"
+        },
+        {
+          "posted_at": "2026-07-10T23:20:00+05:30",
+          "text": "Generator? Never heard of it.",
+          "location_tag": "Penukonda service road",
+          "vehicles": ["AP 02 AB 1234"],
+          "url": "https://social.example/@suri_nightrider/p/1008"
+        }
+      ]
+    },
+    {
+      "platform": "Facebook",
+      "handle": "@ramesh.koti.927",
+      "display_name": "Ramesh Koti",
+      "owner_name": "Ramesh @ Koti",
+      "phone": "9701234567",
+      "email": "ramesh.koti@example.com",
+      "created_at": "2021-09-03",
+      "posts": [
+        {
+          "posted_at": "2025-12-15T11:10:00+05:30",
+          "text": "White Apache for sale. Serious buyers only.",
+          "location_tag": "Dharmavaram",
+          "vehicles": ["AP 39 KT 7788"],
+          "url": "https://social.example/ramesh.koti.927/p/2001"
+        },
+        {
+          "posted_at": "2026-01-08T19:05:00+05:30",
+          "text": "Market road today. Busy as always.",
+          "location_tag": "Dharmavaram market road",
+          "vehicles": ["AP 39 KT 7788"],
+          "url": "https://social.example/ramesh.koti.927/p/2002"
+        },
+        {
+          "posted_at": "2026-02-15T17:40:00+05:30",
+          "text": "Tempo booked for Guntakal. Loading tomorrow.",
+          "location_tag": "Guntakal",
+          "mentions": ["Venkatesh @ Venky"],
+          "vehicles": ["AP 02 CD 4567"],
+          "url": "https://social.example/ramesh.koti.927/p/2003"
+        },
+        {
+          "posted_at": "2026-02-16T21:50:00+05:30",
+          "text": "Shopkeepers should cooperate. Simple.",
+          "location_tag": "Guntakal main road",
+          "url": "https://social.example/ramesh.koti.927/p/2004"
+        },
+        {
+          "posted_at": "2026-04-20T20:30:00+05:30",
+          "text": "Garage open late this week.",
+          "location_tag": "Guntakal garage",
+          "mentions": ["Suresh @ Suri", "Venkatesh @ Venky"],
+          "url": "https://social.example/ramesh.koti.927/p/2005"
+        },
+        {
+          "posted_at": "2026-05-29T22:15:00+05:30",
+          "text": "Market drama. Not my problem.",
+          "location_tag": "Dharmavaram market",
+          "url": "https://social.example/ramesh.koti.927/p/2006"
+        },
+        {
+          "posted_at": "2026-06-02T10:20:00+05:30",
+          "text": "Family visit today.",
+          "location_tag": "Anantapur District Jail",
+          "url": "https://social.example/ramesh.koti.927/p/2007"
+        },
+        {
+          "posted_at": "2026-07-01T18:00:00+05:30",
+          "text": "Old friends, old routes.",
+          "location_tag": "Hindupur",
+          "mentions": ["Suresh @ Suri"],
+          "url": "https://social.example/ramesh.koti.927/p/2008"
+        }
+      ]
+    },
+    {
+      "platform": "Instagram",
+      "handle": "@shaiku_deals",
+      "display_name": "Shaiku Deals",
+      "owner_name": "Mohammed Shaik @ Shaiku",
+      "phone": "9440199887",
+      "email": "shaiku.deals@example.com",
+      "created_at": "2022-06-18",
+      "posts": [
+        {
+          "posted_at": "2025-11-20T12:30:00+05:30",
+          "text": "iPhone accessories wholesale. DM for rates.",
+          "location_tag": "Dharmavaram",
+          "url": "https://social.example/@shaiku_deals/p/3001"
+        },
+        {
+          "posted_at": "2025-12-28T15:10:00+05:30",
+          "text": "New year offer on bulk orders.",
+          "location_tag": "Dharmavaram",
+          "url": "https://social.example/@shaiku_deals/p/3002"
+        },
+        {
+          "posted_at": "2026-01-07T18:45:00+05:30",
+          "text": "Dharmavaram market run. Quick pickup.",
+          "location_tag": "Dharmavaram market road",
+          "vehicles": ["AP 39 KT 7788"],
+          "url": "https://social.example/@shaiku_deals/p/3003"
+        },
+        {
+          "posted_at": "2026-02-10T11:00:00+05:30",
+          "text": "Golden Bull Investors. Verified profits. 3x returns.",
+          "location_tag": "Anantapur",
+          "mentions": ["Imran Basha"],
+          "url": "https://social.example/@shaiku_deals/p/3004"
+        },
+        {
+          "posted_at": "2026-02-20T13:25:00+05:30",
+          "text": "Deposits open. UPI only. Limited slots.",
+          "location_tag": "Anantapur",
+          "mentions": ["Imran Basha", "Sadiq @ Sadi"],
+          "url": "https://social.example/@shaiku_deals/p/3005"
+        },
+        {
+          "posted_at": "2026-03-02T20:10:00+05:30",
+          "text": "Last chance to join the group.",
+          "location_tag": "Anantapur",
+          "url": "https://social.example/@shaiku_deals/p/3006"
+        },
+        {
+          "posted_at": "2026-03-15T09:40:00+05:30",
+          "text": "Account under review. Patience.",
+          "location_tag": "Dharmavaram",
+          "url": "https://social.example/@shaiku_deals/p/3007"
+        },
+        {
+          "posted_at": "2026-06-01T16:20:00+05:30",
+          "text": "Back to business.",
+          "location_tag": "Anantapur",
+          "url": "https://social.example/@shaiku_deals/p/3008"
+        }
+      ]
+    },
+    {
+      "platform": "Telegram",
+      "handle": "@imran_crypto",
+      "display_name": "Imran Crypto",
+      "owner_name": "Imran Basha",
+      "phone": "9550123456",
+      "email": "imran.crypto@example.com",
+      "created_at": "2024-02-02",
+      "posts": [
+        {
+          "posted_at": "2025-10-05T10:00:00+05:30",
+          "text": "Crypto signals. Free trial for new members.",
+          "location_tag": "Anantapur",
+          "url": "https://social.example/imran_crypto/p/4001"
+        },
+        {
+          "posted_at": "2025-11-11T09:15:00+05:30",
+          "text": "Golden Bull launch. Invite only.",
+          "location_tag": "Anantapur",
+          "url": "https://social.example/imran_crypto/p/4002"
+        },
+        {
+          "posted_at": "2025-12-20T18:30:00+05:30",
+          "text": "Members only. Profits credited weekly.",
+          "location_tag": "Anantapur",
+          "url": "https://social.example/imran_crypto/p/4003"
+        },
+        {
+          "posted_at": "2026-01-15T11:45:00+05:30",
+          "text": "New UPI IDs active. Use the pinned message.",
+          "location_tag": "Anantapur",
+          "mentions": ["Sadiq @ Sadi"],
+          "url": "https://social.example/imran_crypto/p/4004"
+        },
+        {
+          "posted_at": "2026-02-18T20:05:00+05:30",
+          "text": "Profits credited. Check your wallets.",
+          "location_tag": "Anantapur",
+          "url": "https://social.example/imran_crypto/p/4005"
+        },
+        {
+          "posted_at": "2026-02-27T14:20:00+05:30",
+          "text": "Withdrawal tax applies to all accounts.",
+          "location_tag": "Anantapur",
+          "url": "https://social.example/imran_crypto/p/4006"
+        },
+        {
+          "posted_at": "2026-03-02T21:10:00+05:30",
+          "text": "Final round. Deposits close tonight.",
+          "location_tag": "Anantapur",
+          "url": "https://social.example/imran_crypto/p/4007"
+        },
+        {
+          "posted_at": "2026-03-10T08:00:00+05:30",
+          "text": "Devices down. See you.",
+          "location_tag": "Anantapur",
+          "url": "https://social.example/imran_crypto/p/4008"
+        }
+      ]
+    },
+    {
+      "platform": "X",
+      "handle": "@anitha_reports",
+      "display_name": "Anitha Reddy",
+      "owner_name": "Anitha Reddy",
+      "phone": "9701122334",
+      "email": "anitha.reports@example.com",
+      "created_at": "2020-01-15",
+      "posts": [
+        {
+          "posted_at": "2026-01-09T20:30:00+05:30",
+          "text": "Chain snatching on Dharmavaram market road this evening. Police have a video from a witness.",
+          "location_tag": "Dharmavaram market road",
+          "url": "https://social.example/anitha_reports/p/5001"
+        },
+        {
+          "posted_at": "2026-01-12T12:10:00+05:30",
+          "text": "Witness identifies a suspect in the market chain snatching case.",
+          "location_tag": "Dharmavaram",
+          "url": "https://social.example/anitha_reports/p/5002"
+        },
+        {
+          "posted_at": "2026-02-17T13:00:00+05:30",
+          "text": "Guntakal shop owner says two men demanded protection money before damaging his counter.",
+          "location_tag": "Guntakal main road",
+          "url": "https://social.example/anitha_reports/p/5003"
+        },
+        {
+          "posted_at": "2026-03-06T10:40:00+05:30",
+          "text": "Investment fraud complaints are rising in Anantapur. Police urge caution with UPI transfers.",
+          "location_tag": "Anantapur",
+          "url": "https://social.example/anitha_reports/p/5004"
+        },
+        {
+          "posted_at": "2026-05-30T21:00:00+05:30",
+          "text": "Vendor assaulted at Dharmavaram vegetable market. Two men detained after witnesses intervened.",
+          "location_tag": "Dharmavaram vegetable market",
+          "url": "https://social.example/anitha_reports/p/5005"
+        },
+        {
+          "posted_at": "2026-06-01T09:20:00+05:30",
+          "text": "Market vendors demand security after the assault. Municipal meeting scheduled.",
+          "location_tag": "Dharmavaram",
+          "url": "https://social.example/anitha_reports/p/5006"
+        },
+        {
+          "posted_at": "2026-07-12T08:15:00+05:30",
+          "text": "Generator stolen from a Penukonda warehouse. Police checking CCTV from the service road.",
+          "location_tag": "Penukonda service road",
+          "url": "https://social.example/anitha_reports/p/5007"
+        },
+        {
+          "posted_at": "2026-08-09T18:45:00+05:30",
+          "text": "Follow-up: chargesheet filed in the vehicle theft ring case. Three accused named.",
+          "location_tag": "Hindupur",
+          "url": "https://social.example/anitha_reports/p/5008"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+FIR-219/2025 | FIRST INFORMATION REPORT
+Police Station: Penukonda PS
+District: Anantapur
+Date of registration: 2025-08-02
+Time of registration: 08:15
+Crime: Warehouse burglary
+Location: Penukonda electronics warehouse, NH-44 service road
+Offence: 305, 331(4) BNS
+Complainant: Meera Rao; d/o Mohan Rao; mobile: 9963011223; address: 7-2, Penukonda town
+This is a synthetic training record. All persons, numbers and events are fictional.STATEMENT OF COMPLAINANT
+Complainant: Meera Rao; d/o Mohan Rao; mobile: 9963011223
+The complainant stated that she is the manager of the Penukonda electronics warehouse.
+On 2025-08-02 at about 07:10 the security guard telephoned her about a broken shutter lock.
+The complainant reported that cartons containing mobile phone accessories were missing.
+The complainant estimated the loss at INR 480,000 and produced the stock register.
+The complainant stated that the warehouse CCTV recorder was also removed from the office.STATEMENT OF SECURITY GUARD
+Witness: R. Basheer; s/o Abdul Rahim; mobile: 9030011223
+The witness stated that he was on night duty at the warehouse gate.
+At about 02:40 he saw a black motorcycle pass the gate twice without lights.
+The witness heard a metallic sound near the loading bay at about 03:10.
+The witness stated that he did not leave the gate because the main gate was chained.
+The witness identified the motorcycle as a black Pulsar with a loud exhaust.SCENE OF CRIME REPORT
+Location: Penukonda electronics warehouse
+The investigating officer: SI K. Prasad; mobile: 9440199111
+The officer recorded that the rear shutter lock was cut with a heavy bolt-cutter.
+Two cartons were found opened near the loading bay.
+Footprints were lifted from the muddy ground behind the warehouse.
+The CCTV recorder was missing from the office shelf; the monitor remained.SEIZURE MEMO
+Evidence: Iron bolt-cutter seized under memo SM-88/25
+The bolt-cutter was recovered from a drain 60 metres behind the warehouse.
+The seizure memo was prepared in the presence of witnesses R. Basheer and M. Salam.
+The tool carried red paint marks matching the warehouse shutter.
+The property was sent to the forensic laboratory for examination.CCTV ANALYSIS
+The investigating officer collected footage from a private camera on the service road.
+The footage shows a black Pulsar motorcycle at 02:38 and again at 03:22.
+The rider is wearing a dark jacket and a full-face helmet.
+The pillion rider is wearing a light-coloured shirt.
+The number plate is partially visible; the first characters appear to be AP 02.VEHICLE DETAILS
+Vehicle: AP 02 AB 1234
+Make and model: Bajaj Pulsar 150
+Colour: Black
+The RTO record lists Suresh @ Suri as the registered owner.
+The same vehicle appears in FIR-104/2025 and FIR-617/2026.
+The vehicle was not recovered during this investigation.SUSPECT IDENTIFICATION
+Suspect: Suresh @ Suri; s/o Venkatappa; mobile: 9848011223
+Suspect: Md. Shake; s/o Nooruddin; mobile: 9440199887
+The suspects were identified from the CCTV footage and the vehicle record.
+The witness R. Basheer identified the black Pulsar in a photograph.
+The investigating officer recorded that both suspects are named in FIR-104/2025.
+Md. Shake was traced through his mobile number and a local informant.CALL DETAIL RECORDS
+The investigating officer obtained CDRs for 9848011223 and 9440199887.
+The records show six calls between the two numbers on 2025-08-01.
+Both numbers were active near the Penukonda tower at 02:30 and 03:30.
+The CDR also shows a call to 9701234567 at 03:40.
+The analysis is attached as CDR-219/2025.ARREST AND REMAND
+Suspect: Suresh @ Suri; s/o Venkatappa
+Date and time of arrest: 2025-08-09 at 05:40
+Place of arrest: Penukonda bus stand
+Suspect: Md. Shake; s/o Nooruddin
+Date and time of arrest: 2025-08-09 at 07:10
+Place of arrest: Dharmavaram old market
+Both accused were produced before the Judicial Magistrate, Penukonda, on 2025-08-09.
+The Magistrate remanded both to judicial custody for fourteen days.CASE DIARY
+2025-08-10: The forensic report on the bolt-cutter was requested.
+2025-08-12: The stock register was verified with the complainant.
+2025-08-14: The CCTV footage was sent for enhancement.
+2025-08-18: The investigating officer recorded the statement of M. Salam.
+2025-08-21: The motorcycle AP 02 AB 1234 was still untraced.
+2025-08-25: The case diary records a possible link to FIR-104/2025.CHARGESHEET SUMMARY
+The chargesheet was filed before the Judicial Magistrate, Penukonda, on 2025-09-02.
+The accused are charged under 305 and 331(4) BNS for burglary.
+The prosecution relies on the CCTV footage, the seizure memo and the CDR analysis.
+Related Case: FIR-104/2025
+The investigating officer recorded that the same motorcycle and suspect appear in FIR-104/2025.
+The case is marked for trial.

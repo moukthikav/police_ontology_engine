@@ -1,0 +1,77 @@
+FIR-301/2026 | FIRST INFORMATION REPORT
+Police Station: Anantapur Rural PS (Cyber Cell)
+District: Anantapur
+Date of registration: 2026-03-05
+Time of registration: 16:30
+Crime: Online investment fraud
+Location: Anantapur rural limits and online
+Offence: 318(4), 319(2), 66D IT Act
+Complainant: Meera Rao; d/o Mohan Rao; mobile: 9963011223; address: 7-2, Penukonda town
+This is a synthetic training record. All persons, numbers and events are fictional.STATEMENT OF COMPLAINANT
+Complainant: Meera Rao; d/o Mohan Rao; mobile: 9963011223
+The complainant stated that she received a WhatsApp message offering a guaranteed return investment.
+The sender introduced herself as a relationship manager of a trading platform.
+The complainant was added to a Telegram group named "Golden Bull Investors".
+The group shared screenshots of profits and asked members to deposit funds to a UPI ID.
+The complainant transferred INR 240,000 in four transactions between 2026-02-20 and 2026-03-02.
+The platform stopped responding after the last transfer.TRANSACTION LOG
+The complainant produced a bank statement from her savings account.
+2026-02-20: INR 60,000 to UPI ID goldenbull@ybl
+2026-02-24: INR 60,000 to UPI ID goldenbull@ybl
+2026-02-27: INR 60,000 to UPI ID tradehelp@axl
+2026-03-02: INR 60,000 to UPI ID tradehelp@axl
+The total amount transferred is INR 240,000.
+The complainant also paid INR 12,000 as "withdrawal tax" to a third UPI ID.BANK AND UPI DETAILS
+Financial account: goldenbull@ybl
+Financial account: tradehelp@axl
+The UPI IDs were mapped to bank accounts at two private banks.
+The account holder for goldenbull@ybl is Imran Basha, resident of Anantapur.
+The account holder for tradehelp@axl is Sadiq @ Sadi, resident of Guntakal.
+Both accounts were opened in January 2026 and received multiple small credits.SOCIAL MEDIA ACCOUNTS
+Social account: Telegram @imran_crypto
+Social account: Instagram @shaiku_deals
+The Telegram group "Golden Bull Investors" was created by @imran_crypto.
+The Instagram account @shaiku_deals advertised the same investment scheme.
+The accounts used profile photographs copied from a foreign trading website.
+The complainant identified the Telegram profile from a screenshot.DEVICE AND IMEI DETAILS
+Device: IMEI 356789012345678
+Device: IMEI 356789012345679
+The Telegram account was active on a handset with IMEI 356789012345678.
+The Instagram account was active on a handset with IMEI 356789012345679.
+Both devices were active on the Anantapur rural tower on 2026-03-02.
+The IMEI records were obtained from the service provider.CALL DETAIL RECORDS
+The investigating officer obtained CDRs for 9550123456 and 9666123456.
+The records show 14 calls between the two numbers in February 2026.
+Both numbers were active near the Anantapur rural tower during the transfers.
+The CDR also shows a call to 9440199887 on 2026-02-25.
+The analysis is attached as CDR-301/2026.SUSPECT IDENTIFICATION
+Suspect: Imran Basha; s/o Abdul Basha; mobile: 9550123456
+Suspect: Sadiq @ Sadi; s/o Ismail; mobile: 9666123456
+The suspects were identified through the UPI account records and the Telegram profile.
+The complainant identified Imran Basha's photograph from the Telegram profile.
+The investigating officer recorded that the Instagram account @shaiku_deals is linked to Mohammed Shaik @ Shaiku.SEARCH AND SEIZURE
+Search conducted at: 3-4, Old Town, Anantapur
+The search was conducted on 2026-03-11 in the presence of two independent witnesses.
+Seized items: two laptops, four SIM cards, three mobile phones and a diary.
+The diary contains handwritten notes of UPI IDs and bank account numbers.
+The seized devices were sent to the forensic laboratory for examination.ARREST AND REMAND
+Suspect: Imran Basha; s/o Abdul Basha
+Date and time of arrest: 2026-03-11 at 06:50
+Place of arrest: Old Town, Anantapur
+Suspect: Sadiq @ Sadi; s/o Ismail
+Date and time of arrest: 2026-03-11 at 11:30
+Place of arrest: Guntakal bus stand
+Both accused were produced before the Judicial Magistrate, Anantapur, on 2026-03-11.
+The Magistrate remanded both to judicial custody for fourteen days.CASE DIARY
+2026-03-12: The bank account statements were requested.
+2026-03-14: The UPI IDs were mapped to the accused.
+2026-03-16: The seized devices were sent for forensic examination.
+2026-03-18: The complainant identified the Telegram profile.
+2026-03-21: The CDR analysis was placed on file.
+2026-03-25: The case diary records a possible link to FIR-042/2026 through @shaiku_deals.CHARGESHEET SUMMARY
+The chargesheet was filed before the Judicial Magistrate, Anantapur, on 2026-04-02.
+The accused are charged under 318(4), 319(2) BNS and 66D of the IT Act.
+The prosecution relies on the transaction log, the UPI records and the device analysis.
+Related Case: FIR-042/2026
+The investigating officer recorded that the Instagram account @shaiku_deals is also linked to FIR-042/2026.
+The case is marked for trial.

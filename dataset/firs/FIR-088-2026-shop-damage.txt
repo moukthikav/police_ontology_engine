@@ -1,0 +1,74 @@
+FIR-088/2026 | FIRST INFORMATION REPORT
+Police Station: Guntakal Urban PS
+District: Anantapur
+Date of registration: 2026-02-17
+Time of registration: 11:20
+Crime: Criminal damage and extortion
+Location: Sri Balaji mobile shop, Guntakal main road
+Offence: 329(4), 308(2) BNS
+Complainant: S. Khader Basha; s/o S. Hussain; mobile: 9866012345; address: 9-3, Guntakal
+This is a synthetic training record. All persons, numbers and events are fictional.STATEMENT OF COMPLAINANT
+Complainant: S. Khader Basha; s/o S. Hussain; mobile: 9866012345
+The complainant stated that two men came to his mobile shop on 2026-02-16 at about 20:30.
+The men demanded INR 50,000 as a monthly payment for "protection".
+The complainant refused and asked them to leave.
+The men returned at about 22:10 and damaged the glass counter and three display phones.
+The complainant reported a loss of about INR 85,000.STATEMENT OF WITNESS
+Witness: P. Anjaneyulu; s/o P. Ramaiah; mobile: 9011122334
+The witness stated that he runs a tea stall opposite the mobile shop.
+The witness saw a grey tempo stop in front of the shop at about 22:05.
+The witness heard the sound of breaking glass and saw two men run to the tempo.
+The witness noted the tempo's partial number as AP 02 CD.
+The witness stated that one man was wearing a blue shirt and the other a black jacket.SCENE OF CRIME REPORT
+Location: Sri Balaji mobile shop, Guntakal main road
+Investigating officer: SI T. Nagaraju; mobile: 9440133555
+The officer recorded that the glass counter was shattered and three display phones were damaged.
+A iron rod was recovered from the shop floor and seized under memo SM-88/26.
+The shop camera was facing the counter and captured the incident.
+The officer prepared a rough sketch of the shop and the road.VEHICLE DETAILS
+Vehicle: AP 02 CD 4567
+Make and model: Tata Ace tempo
+Colour: Grey
+The RTO record lists Venkatesh @ Venky as the registered owner.
+The vehicle was reported as used in FIR-417/2026.
+The tempo was recovered from a garage in Guntakal on 2026-02-25.DAMAGE ASSESSMENT
+Evidence: Damaged glass counter, three display phones and an iron rod
+The complainant produced purchase invoices for the damaged phones.
+The total assessed loss is INR 85,400.
+The iron rod was sent to the forensic laboratory for fingerprint examination.
+The shop camera recording was preserved with a hash value.CCTV ANALYSIS
+The shop camera recorded two men entering at 22:07 and leaving at 22:12.
+One man is wearing a blue shirt; the other is wearing a black jacket.
+The camera recorded a grey tempo waiting outside with its hazard lights on.
+The number plate is partially visible as AP 02 CD 4567.
+The recording was copied to a pen drive in the presence of the complainant.SUSPECT IDENTIFICATION
+Suspect: Ramesh @ Koti; s/o Ramaiah; mobile: 9701234567
+Suspect: Venkatesh @ Venky; s/o Subbaiah; mobile: 9866123456
+The suspects were identified through the vehicle record and the CCTV footage.
+The witness P. Anjaneyulu identified Venkatesh @ Venky in a photo array.
+The investigating officer recorded that Ramesh @ Koti is named in FIR-042/2026.CALL DETAIL RECORDS
+The investigating officer obtained CDRs for 9701234567 and 9866123456.
+The records show four calls between the two numbers on 2026-02-16.
+Both numbers were active near the Guntakal main road tower at 22:00.
+The CDR also shows a call to 9440199887 at 22:30.
+The analysis is attached as CDR-88/2026.ARREST AND REMAND
+Suspect: Ramesh @ Koti; s/o Ramaiah
+Date and time of arrest: 2026-02-22 at 07:15
+Place of arrest: Guntakal railway station
+Suspect: Venkatesh @ Venky; s/o Subbaiah
+Date and time of arrest: 2026-02-22 at 10:40
+Place of arrest: Guntakal garage
+Both accused were produced before the Judicial Magistrate, Guntakal, on 2026-02-22.
+The Magistrate remanded both to judicial custody for fourteen days.CASE DIARY
+2026-02-23: The damaged phones were sent for valuation.
+2026-02-25: The tempo AP 02 CD 4567 was recovered from a garage.
+2026-02-27: The garage owner was examined.
+2026-03-01: The fingerprint report on the iron rod was requested.
+2026-03-04: The complainant produced the shop's purchase invoices.
+2026-03-08: The case diary records a possible link to FIR-042/2026.CHARGESHEET SUMMARY
+The chargesheet was filed before the Judicial Magistrate, Guntakal, on 2026-03-15.
+The accused are charged under 329(4) and 308(2) BNS.
+The prosecution relies on the shop CCTV, the seizure memo and the CDR analysis.
+Related Case: FIR-042/2026
+The investigating officer recorded that the same suspect appears in FIR-042/2026.
+The case is marked for trial.

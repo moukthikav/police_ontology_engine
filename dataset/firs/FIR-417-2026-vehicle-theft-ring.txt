@@ -1,0 +1,82 @@
+FIR-417/2026 | FIRST INFORMATION REPORT
+Police Station: Hindupur I Town PS
+District: Anantapur
+Date of registration: 2026-04-21
+Time of registration: 09:10
+Crime: Vehicle theft and receiving stolen property
+Location: Hindupur old town and surrounding villages
+Offence: 303(2), 317(2) BNS
+Complainant: N. Arun; s/o Anjaneyulu; mobile: 9012345678; address: Gollapalli Cross
+This is a synthetic training record. All persons, numbers and events are fictional.STATEMENT OF COMPLAINANT
+Complainant: N. Arun; s/o Anjaneyulu; mobile: 9012345678
+The complainant stated that his black Bajaj Pulsar was stolen from outside his tea stall.
+The theft occurred on the night of 2026-04-19.
+The motorcycle registration is AP 02 AB 1234.
+The complainant reported that the vehicle had a temporary rear plate and a loud exhaust.
+The complainant stated that he had seen the same motorcycle near the highway in June 2025.STATEMENT OF WITNESS
+Witness: K. Narayana; s/o Late Ramaiah; mobile: 9885012345
+The witness stated that he saw two men pushing a black motorcycle towards a tempo at about 23:30.
+The witness recognised one man from the Gollapalli robbery case.
+The witness stated that the tempo was grey and had a partial number AP 02 CD.
+The witness gave a written statement at the Hindupur I Town PS on 2026-04-21.SCENE OF CRIME REPORT
+Location: Gollapalli Cross, NH-44
+Investigating officer: SI P. Ravi Kumar; mobile: 9440112233
+The officer recorded drag marks from the tea stall to the service road.
+A broken indicator lens was recovered from the spot.
+The officer requested footage from the fuel station camera 400 metres away.
+The scene sketch was prepared in the presence of the complainant.VEHICLE DETAILS
+Vehicle: AP 02 AB 1234
+Vehicle: AP 39 KT 7788
+Vehicle: AP 02 CD 4567
+The three vehicles were recovered from a garage in Guntakal on 2026-04-28.
+AP 02 AB 1234 is registered to Suresh @ Suri.
+AP 39 KT 7788 is registered to Ramesh @ Koti.
+AP 02 CD 4567 is registered to Venkatesh @ Venky.
+The engines and chassis numbers were verified by the RTO.RTO RECORDS
+The RTO record for AP 02 AB 1234 shows a change of ownership in 2024.
+The RTO record for AP 39 KT 7788 shows a hypothecation entry with a finance company.
+The RTO record for AP 02 CD 4567 shows a goods-carrier permit for Guntakal.
+The officer recorded that the three owners share a common address history in Hindupur.
+The RTO response is attached as RTO-417/2026.CCTV ANALYSIS
+The fuel station camera recorded a grey tempo at 23:42 on 2026-04-19.
+The tempo's number plate is partially visible as AP 02 CD.
+A black motorcycle is loaded into the tempo at 23:48.
+The footage was preserved with a hash value.
+The officer recorded that the tempo matches the vehicle in FIR-088/2026.SUSPECT IDENTIFICATION
+Suspect: Suresh @ Suri; s/o Venkatappa; mobile: 9848011223
+Suspect: Ramesh @ Koti; s/o Ramaiah; mobile: 9701234567
+Suspect: Venkatesh @ Venky; s/o Subbaiah; mobile: 9866123456
+The suspects were identified through the RTO records, the CCTV footage and the witness statement.
+The witness K. Narayana identified Suresh @ Suri in a photo array.
+The officer recorded that the three suspects are named in FIR-104/2025, FIR-219/2025, FIR-042/2026 and FIR-088/2026.CALL DETAIL RECORDS
+The investigating officer obtained CDRs for 9848011223, 9701234567 and 9866123456.
+The records show 22 calls among the three numbers between 2026-04-18 and 2026-04-20.
+All three numbers were active near the Hindupur and Guntakal towers during the theft.
+The CDR also shows a call to 9440199887 on 2026-04-20.
+The analysis is attached as CDR-417/2026.ARREST AND REMAND
+Suspect: Suresh @ Suri; s/o Venkatappa
+Date and time of arrest: 2026-04-28 at 06:10
+Place of arrest: Guntakal garage
+Suspect: Ramesh @ Koti; s/o Ramaiah
+Date and time of arrest: 2026-04-28 at 08:30
+Place of arrest: Guntakal garage
+Suspect: Venkatesh @ Venky; s/o Subbaiah
+Date and time of arrest: 2026-04-28 at 10:00
+Place of arrest: Guntakal garage
+All three accused were produced before the Judicial Magistrate, Hindupur, on 2026-04-28.
+The Magistrate remanded all three to judicial custody for fourteen days.CASE DIARY
+2026-04-29: The recovered vehicles were sent for mechanical inspection.
+2026-05-01: The RTO records were verified.
+2026-05-03: The garage owner was examined.
+2026-05-05: The CCTV footage was sent for enhancement.
+2026-05-08: The CDR analysis was placed on file.
+2026-05-12: The case diary records links to FIR-104/2025, FIR-219/2025, FIR-042/2026 and FIR-088/2026.CHARGESHEET SUMMARY
+The chargesheet was filed before the Judicial Magistrate, Hindupur, on 2026-05-20.
+The accused are charged under 303(2) and 317(2) BNS.
+The prosecution relies on the RTO records, the CCTV footage and the CDR analysis.
+Related Case: FIR-104/2025
+Related Case: FIR-219/2025
+Related Case: FIR-042/2026
+Related Case: FIR-088/2026
+The investigating officer recorded that the recovered vehicles connect the four earlier cases.
+The case is marked for trial.
