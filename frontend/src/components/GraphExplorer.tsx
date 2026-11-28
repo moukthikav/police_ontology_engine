@@ -109,14 +109,14 @@ export default function GraphExplorer({ view, cases, mode, caseNumber, personId,
     const visible = new Set(nodes.map((node) => node.id));
     const edges = view.edges.filter((edge) => visible.has(edge.source) && visible.has(edge.target)).map((edge) => {
       const active = focusEdges.has(edge.id);
-      const color = active ? '#f0bd72' : '#89968f';
+      const color = active ? '#8fc4f0' : '#6a849c';
       return {
         id: edge.id, source: edge.source, target: edge.target, type: anchor ? 'straight' : 'default',
         markerEnd: { type: MarkerType.ArrowClosed, color, width: 14, height: 14 },
         style: { stroke: color, strokeWidth: active ? 2.2 : 1.65, opacity: focusEdges.size && !active ? 0.17 : 0.77 },
         label: active ? edge.type.replaceAll('_', ' ').toLowerCase() : undefined,
-        labelStyle: { fill: '#c6d9f3', fontSize: 10 },
-        labelBgStyle: { fill: '#111b28' },
+        labelStyle: { fill: '#d6e9fa', fontSize: 10 },
+        labelBgStyle: { fill: '#14202e' },
       };
     });
     return { nodes, edges };
@@ -182,7 +182,7 @@ export default function GraphExplorer({ view, cases, mode, caseNumber, personId,
           const relation = view.edges.find((item) => item.id === edge.id);
           if (relation) onSource(relation.citation);
         }}>
-        <Background variant={BackgroundVariant.Dots} color="#37403e" gap={19} size={0.9} />
+        <Background variant={BackgroundVariant.Dots} color="#2a4057" gap={19} size={0.9} />
         <Controls position="bottom-left" showInteractive={false} />
         <Recenter revision={revision + ':' + compact + ':' + diagram.nodes.map((node) => node.id).join(',')} />
       </ReactFlow>
