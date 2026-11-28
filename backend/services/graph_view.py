@@ -2,7 +2,6 @@
 
 import json
 
-from services import normalizer
 
 
 def _unique(items):
@@ -61,8 +60,8 @@ def build_graph_view(store, mode="summary", case_number=None, person_id=None, ty
     # Only FIR/case-diary documents define cases. Jail and social exports link to
     # existing cases and must not appear as cases of their own.
     case_of = {
-        key: normalizer.case_number(doc) for key, doc in documents.items()
-        if normalizer.case_number(doc).startswith("FIR-")
+        key: doc.get("fir_number", "") for key, doc in documents.items()
+        if str(doc.get("fir_number", "")).startswith("FIR-")
     }
     wanted = {value.strip() for value in (types or "").split(",") if value.strip()} or None
     limit = max(20, min(int(limit or 250), 600))
