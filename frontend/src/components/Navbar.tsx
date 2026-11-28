@@ -2,7 +2,7 @@ import { Database, Download, Layers3, Upload } from 'lucide-react';
 import { sampleURL } from '../api/client';
 import type { Status } from '../types';
 
-export type View = 'workspace' | 'graph' | 'chat' | 'review';
+export type View = 'workspace' | 'graph' | 'chat' | 'connections' | 'uploads' | 'review';
 
 export function Brand() {
   return <div className="brand"><Layers3 size={30} strokeWidth={1.8} />

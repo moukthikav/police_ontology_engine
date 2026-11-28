@@ -71,6 +71,22 @@ No `.env` file was read or modified.
 - `App.tsx` — the chat panel is no longer embedded in the workspace; it only
   renders on the Chat view. The workspace is now a single full-width graph.
 
+## Navigation and discovery (follow-up)
+
+- `Navbar.tsx` / `App.tsx` — added **Connections** and **Uploads** views; the
+  header's **Upload document** button now opens the Uploads page.
+- `Uploads.tsx` (new) — dedicated full-page upload area with drag-and-drop,
+  document type, police station, progress stages and a sample-data guide.
+  Accepts PDF, TXT and JSON.
+- `Connections.tsx` (new) — pick any two people and trace the shortest recorded
+  path between them across all cases, custody, social posts and vehicles, even
+  when they are not named in the same case. Shows each relationship and its
+  citation, with dossier/case shortcuts.
+- `GraphExplorer.tsx` — the Filters panel now has a searchable name box; typing
+  a fragment (e.g. `sur`) lists matching entities with their type, and selecting
+  one opens its dossier, case graph or source.
+- Graph edge and background colours switched to blue to match the theme.
+
 ## Verification
 
 - `python -m compileall -q backend` — OK.

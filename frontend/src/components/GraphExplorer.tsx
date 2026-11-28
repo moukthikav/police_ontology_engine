@@ -1,5 +1,5 @@
 import { Background, BackgroundVariant, Controls, Handle, MarkerType, Position, ReactFlow, useReactFlow, type Node, type NodeProps } from '@xyflow/react';
-import { AtSign, Building2, CarFront, Clock3, Fingerprint, FolderOpen, GitBranch, Landmark, LocateFixed, Lock, MapPin, MessageSquare, Network, Scale, ScanLine, SlidersHorizontal, UserRound, X } from 'lucide-react';
+import { AtSign, Building2, CarFront, Clock3, Fingerprint, FolderOpen, GitBranch, Landmark, LocateFixed, Lock, MapPin, MessageSquare, Network, Scale, ScanLine, Search, SlidersHorizontal, UserRound, X } from 'lucide-react';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { api, errorMessage } from '../api/client';
 import { entityTypes, type Citation, type Entity, type EntityType, type Graph, type GraphView, type GraphViewMode } from '../types';
@@ -60,6 +60,8 @@ export default function GraphExplorer({ view, cases, mode, caseNumber, personId,
   const [pathOpen, setPathOpen] = useState(false);
   const [filterOpen, setFilterOpen] = useState(false);
   const [filters, setFilters] = useState<EntityType[]>([]);
+  const [nameQuery, setNameQuery] = useState('');
+  const [nameFocus, setNameFocus] = useState(false);
   const [from, setFrom] = useState('');
   const [to, setTo] = useState('');
   const [path, setPath] = useState<Graph | null>(null);
@@ -69,6 +71,10 @@ export default function GraphExplorer({ view, cases, mode, caseNumber, personId,
   const entity = view.nodes.find((node) => node.id === selected);
   const activePath = path && path.nodes.every((node) => view.nodes.some((current) => current.id === node.id)) ? path : null;
   const available = entityTypes.filter((type) => view.nodes.some((node) => node.type === type));
+  const nameMatches = nameQuery.trim().length < 1 ? [] : view.nodes
+    .filter((node) => node.name.toLowerCase().includes(nameQuery.trim().toLowerCase()))
+    .sort((a, b) => a.name.toLowerCase().indexOf(nameQuery.trim().toLowerCase()) - b.name.toLowerCase().indexOf(nameQuery.trim().toLowerCase()) || a.name.localeCompare(b.name))
+    .slice(0, 20);
 
   const diagram = useMemo(() => {
     const present = new Set(view.nodes.map((node) => node.id));
@@ -198,10 +204,32 @@ export default function GraphExplorer({ view, cases, mode, caseNumber, personId,
       <button className="icon-button close-button" aria-label="Close entity details" onClick={() => setSelected(null)}><X size={16} /></button>
     </div>}
     {filterOpen && <div className="legend" aria-label="Entity type filters">
-      {available.map((type) => <button key={type} aria-pressed={!filters.length || filters.includes(type)} onClick={() =>
-        setFilters((values) => values.includes(type) ? values.filter((value) => value !== type) : [...values, type])}>
-        <i style={{ background: colors[type] }} />{type.replace(/([a-z])([A-Z])/g, '$1 $2')}
-      </button>)}
+      <div className="name-search">
+        <Search size={15} />
+        <input aria-label="Find entity by name" value={nameQuery} placeholder="Type a name, e.g. sur…" maxLength={80}
+          onChange={(event) => setNameQuery(event.target.value)}
+          onFocus={() => setNameFocus(true)} onBlur={() => window.setTimeout(() => setNameFocus(false), 160)} />
+        {nameQuery && <button className="icon-button" aria-label="Clear name search" onClick={() => setNameQuery('')}><X size={14} /></button>}
+      </div>
+      {nameFocus && nameQuery.trim() && <div className="name-results" role="listbox" aria-label="Matching entities">
+        {nameMatches.length ? nameMatches.map((node) => <button key={node.id} role="option" aria-selected={selected === node.id}
+          onMouseDown={(event) => event.preventDefault()}
+          onClick={() => {
+            setSelected(node.id); setNameQuery(''); setNameFocus(false); setPath(null);
+            if (node.type === 'Person') onPerson(node.id);
+            else if (node.type === 'Case') onCase(node.name);
+            else if (node.sources[0]) onSource(node.sources[0]);
+          }}>
+          <i style={{ background: colors[node.type] }} />
+          <span><strong>{node.name}</strong><small>{node.type.replace(/([a-z])([A-Z])/g, '$1 $2')}</small></span>
+        </button>) : <p>No entity matches “{nameQuery}”.</p>}
+      </div>}
+      <div className="legend-types">
+        {available.map((type) => <button key={type} aria-pressed={!filters.length || filters.includes(type)} onClick={() =>
+          setFilters((values) => values.includes(type) ? values.filter((value) => value !== type) : [...values, type])}>
+          <i style={{ background: colors[type] }} />{type.replace(/([a-z])([A-Z])/g, '$1 $2')}
+        </button>)}
+      </div>
       {filters.length > 0 && <button className="clear" onClick={() => setFilters([])}>Clear filters</button>}
     </div>}
     <div className="graph-caption"><span><i />{caption}</span>

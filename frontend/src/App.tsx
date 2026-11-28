@@ -1,19 +1,22 @@
-import { CircleAlert, ClipboardList, Columns2, MessagesSquare, Moon, Network, Sun } from 'lucide-react';
+import { CircleAlert, ClipboardList, Columns2, FileUp, Link2, MessagesSquare, Moon, Network, Sun } from 'lucide-react';
 import { useCallback, useEffect, useState } from 'react';
 import { api, errorMessage } from './api/client';
+import Connections from './components/Connections';
 import GraphExplorer from './components/GraphExplorer';
 import HitlReviewPanel from './components/HitlReviewPanel';
 import Navbar, { Brand, StorageStatus, type View } from './components/Navbar';
-import PdfUploadModal from './components/PdfUploadModal';
 import PersonDossier from './components/PersonDossier';
 import SearchChatPanel from './components/SearchChatPanel';
 import SourceViewerDrawer from './components/SourceViewerDrawer';
+import Uploads from './components/Uploads';
 import type { ChatTurn, Citation, Graph, GraphView, GraphViewMode, Review, SearchResult, Status } from './types';
 
 const navigation = [
   { id: 'workspace', label: 'Workspace', icon: Columns2 },
   { id: 'graph', label: 'Graph explorer', icon: Network },
+  { id: 'connections', label: 'Connections', icon: Link2 },
   { id: 'chat', label: 'Chat', icon: MessagesSquare },
+  { id: 'uploads', label: 'Uploads', icon: FileUp },
   { id: 'review', label: 'Review queue', icon: ClipboardList },
 ] as const;
 
@@ -36,7 +39,6 @@ export default function App() {
   const [source, setSource] = useState<Citation | null>(null);
   const [dossierId, setDossierId] = useState<string | null>(null);
   const [chatSeed, setChatSeed] = useState<string | null>(null);
-  const [upload, setUpload] = useState(false);
   const [connectionError, setConnectionError] = useState('');
   const [queryError, setQueryError] = useState('');
   const [searching, setSearching] = useState(false);
@@ -131,7 +133,7 @@ export default function App() {
     }}>{dark ? <Sun size={16} /> : <Moon size={16} />}{dark ? 'Light appearance' : 'Dark appearance'}</button>
     <StorageStatus status={status} /></aside>
     <div className="work-area">
-    <Navbar title={view === 'workspace' ? 'Investigation workspace' : navigation.find(item => item.id === view)!.label} onUpload={() => setUpload(true)} />
+    <Navbar title={view === 'workspace' ? 'Investigation workspace' : navigation.find(item => item.id === view)!.label} onUpload={() => setView('uploads')} />
     {view === 'workspace' && <dl className="workspace-summary">{[ 
       ['Indexed records', status?.total_documents], ['Entities', status?.total_nodes],
       ['Relationships', status ? graph.edges.length : undefined], ['Cross-case links', status?.cross_case_links],
@@ -145,13 +147,13 @@ export default function App() {
       {showGraph && <GraphExplorer view={viewGraph} cases={graph.nodes.filter(node => node.type === 'Case')}
         mode={graphMode} caseNumber={graphCase} personId={graphPerson} selected={selected} setSelected={setSelected}
         matches={result?.matched_subgraph ?? null} onMode={changeGraphMode} onPerson={openPerson} onCase={openCase} onSource={setSource} />}
+      {view === 'connections' && <Connections people={graph.nodes.filter(node => node.type === 'Person')}
+        onSource={setSource} onPerson={openPerson} onCase={openCase} />}
+      {view === 'uploads' && <Uploads complete={refresh} focus={() => { setView('graph'); changeGraphMode('summary'); }} />}
       {view === 'review' && <HitlReviewPanel reviews={reviews} refresh={refresh} onSource={setSource} />}
       {source && <SourceViewerDrawer citation={source} close={() => setSource(null)} />}
       {dossierId && <PersonDossier id={dossierId} close={() => setDossierId(null)} onSource={setSource}
         onCase={openCase} onAsk={askAbout} onNetwork={viewNetwork} />}
     </main></div>
-    {upload && <PdfUploadModal close={() => setUpload(false)} complete={refresh} focus={(id) => {
-      setUpload(false); setView('workspace'); setSelected(id);
-    }} />}
   </div>;
 }

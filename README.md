@@ -37,6 +37,8 @@ The default storage backend is a local SQLite database at `backend/data/pole.sql
 
 Search combines local MiniLM passage vectors, BM25 term matching, normalized registrations and FIR identifiers, and graph neighborhoods. Lexical and dense ranks are fused before selecting up to five passages. Each passage retains its original page, lines, and verbatim text. At startup the backend refreshes older chunk embeddings in batches when the local model is available.
 
+The sidebar separates the workspace, full-page graph, person connections, chat, uploads and review queue. The graph Filters panel includes a name search: type a fragment such as `sur` and select a match to open its dossier, case or source. The Connections page traces the shortest recorded path between any two people across all indexed cases, custody records and social posts. The Uploads page accepts PDF, TXT and structured JSON files.
+
 Person lookups rank indexed names and aliases using the supplied name, initials, and conversation details such as a station, FIR, vehicle, or incident. Ambiguous matches appear in chat with a similarity score, record references, and a confirmation action. A sufficiently separated exact match opens directly. Confirmed-person answers use source mentions and directly connected relationships. The similarity score is a ranking heuristic. “New chat” clears the conversation context.
 
 Run the synthetic retrieval and disambiguation regression suite from the backend directory with `..\.venv\Scripts\python.exe -m unittest discover -s tests -v`.
