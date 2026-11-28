@@ -116,7 +116,7 @@ export default function App() {
   }
 
   const showGraph = view === 'graph' || view === 'workspace';
-  const showSearch = view === 'chat' || view === 'workspace';
+  const showSearch = view === 'chat';
   return <div className="app-shell" data-theme={dark ? "dark" : "light"}>
     <aside className="sidebar"><Brand />
     <nav className="navigation" aria-label="Workspace views">

@@ -63,6 +63,14 @@ No `.env` file was read or modified.
   guidance, and documents the new dataset and dossier/graph-view features.
 - `CHANGES.md` — this file.
 
+## UI refinements (follow-up)
+
+- `styles.css` — replaced the green/amber palette throughout with a calm blue
+  theme: light and dark shells, sidebar, primary buttons, graph canvas,
+  citations, source viewer and dialogs.
+- `App.tsx` — the chat panel is no longer embedded in the workspace; it only
+  renders on the Chat view. The workspace is now a single full-width graph.
+
 ## Verification
 
 - `python -m compileall -q backend` — OK.
