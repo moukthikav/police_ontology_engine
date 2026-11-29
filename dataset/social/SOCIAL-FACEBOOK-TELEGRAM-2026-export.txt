@@ -1,0 +1,45 @@
+SOCIAL-FACEBOOK-TELEGRAM-2026 | PLATFORM EXPORT
+Profile 1 of 2
+Platform: Facebook
+Handle: @ramesh.koti.927
+Display name: Ramesh Koti
+Owner: Ramesh @ Koti
+Phone: 9701234567
+Email: ramesh.koti@example.com
+Created: 2021-09-03
+Post 1 | 2025-12-15T11:10:00+05:30 | White Apache for sale. Serious buyers only. | vehicles: AP 39 KT 7788
+location: Dharmavaram
+url: https://social.example/ramesh.koti.927/p/2001
+Post 2 | 2026-02-15T17:40:00+05:30 | Tempo booked for Guntakal. Loading tomorrow. | vehicles: AP 02 CD 4567
+location: Guntakal
+mentions: Venkatesh @ Venky
+url: https://social.example/ramesh.koti.927/p/2003
+Post 3 | 2026-04-20T20:30:00+05:30 | Garage open late this week.
+mentions: Suresh @ Suri, Venkatesh @ Venky
+url: https://social.example/ramesh.koti.927/p/2005
+Post 4 | 2026-06-02T10:20:00+05:30 | Family visit today.
+location: Anantapur District Jail
+url: https://social.example/ramesh.koti.927/p/2007
+Synthetic training record. All persons, numbers and events are fictional.
+SOCIAL-FACEBOOK-TELEGRAM-2026 | PLATFORM EXPORT
+Profile 2 of 2
+Platform: Telegram
+Handle: @imran_crypto
+Display name: Imran Crypto
+Owner: Imran Basha
+Phone: 9550123456
+Email: imran.crypto@example.com
+Created: 2024-02-02
+Post 1 | 2025-11-11T09:15:00+05:30 | Golden Bull launch. Invite only.
+location: Anantapur
+url: https://social.example/imran_crypto/p/4002
+Post 2 | 2026-01-15T11:45:00+05:30 | New UPI IDs active. Use the pinned message.
+mentions: Sadiq @ Sadi
+url: https://social.example/imran_crypto/p/4004
+Post 3 | 2026-02-18T20:05:00+05:30 | Profits credited. Check your wallets.
+location: Anantapur
+url: https://social.example/imran_crypto/p/4005
+Post 4 | 2026-03-10T08:00:00+05:30 | Devices down. See you.
+location: Anantapur
+url: https://social.example/imran_crypto/p/4008
+Synthetic training record. All persons, numbers and events are fictional.

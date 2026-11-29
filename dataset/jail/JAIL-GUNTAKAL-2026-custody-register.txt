@@ -1,0 +1,34 @@
+JAIL-GUNTAKAL-2026 | CUSTODY REGISTER
+Record 1 of 2
+Prisoner ID: PR-2026-0902
+Name: Venkatesh @ Venky
+Aliases: Venky, Venkatesh
+Father: Subbaiah
+Phone: 9866123456
+Facility: Guntakal Sub-Jail
+Admission: 2026-06-03
+Release:
+Status: UNDER_TRIAL
+Block: A-4
+Custody: Judicial custody
+Offences: 329(4) BNS, 308(2) BNS, 303(2) BNS, 115(2) BNS
+FIR: FIR-088/2026, FIR-417/2026, FIR-502/2026
+Remarks: Tempo AP 02 CD 4567 recovered from his garage.
+Synthetic training record. All persons, numbers and events are fictional.
+JAIL-GUNTAKAL-2026 | CUSTODY REGISTER
+Record 2 of 2
+Prisoner ID: PR-2026-0845
+Name: Sadiq @ Sadi
+Aliases: Sadi, Sadiq
+Father: Ismail
+Phone: 9666123456
+Facility: Anantapur District Jail
+Admission: 2026-03-11
+Release:
+Status: UNDER_TRIAL
+Block: D-1
+Custody: Judicial custody
+Offences: 318(4) BNS, 319(2) BNS, 66D IT Act
+FIR: FIR-301/2026
+Remarks: UPI account tradehelp@axl mapped to his bank account.
+Synthetic training record. All persons, numbers and events are fictional.

@@ -152,16 +152,132 @@ def structured_pages(payload):
     return pages, index
 
 
-def parse_upload(file_name, data):
-    """Return (pages, structured_index). Index is None for PDF/TXT uploads."""
-    if Path(file_name).suffix.lower() == ".json":
+_JAIL_LABELS = {
+    "prisoner id": "prisoner_id", "prisoner no": "prisoner_id",
+    "name": "person_name", "person name": "person_name",
+    "aliases": "aliases", "alias": "aliases",
+    "father": "father_name", "father name": "father_name",
+    "phone": "phone", "facility": "facility",
+    "admission": "admission_date", "admission date": "admission_date",
+    "release": "release_date", "release date": "release_date",
+    "status": "status", "block": "block",
+    "custody": "custody_type", "custody type": "custody_type",
+    "offences": "offences", "offense": "offences",
+    "fir": "fir_numbers", "fir numbers": "fir_numbers", "fir numbers linked": "fir_numbers",
+    "remarks": "remarks",
+}
+
+_SOCIAL_LABELS = {
+    "platform": "platform", "handle": "handle",
+    "display name": "display_name", "owner": "owner_name", "owner name": "owner_name",
+    "phone": "phone", "email": "email",
+    "created": "created_at", "created at": "created_at",
+}
+
+
+def _label_value(line):
+    match = re.match(r"^\s*([^:]+?)\s*:\s*(.*)$", line)
+    if not match:
+        return None, None
+    return match.group(1).strip().casefold(), match.group(2).strip()
+
+
+def _list_value(value):
+    return [item.strip() for item in re.split(r"[,;]", value) if item.strip()]
+
+
+def _social_extra(post, line):
+    label, value = _label_value(line)
+    if label == "location":
+        post["location_tag"] = value
+    elif label == "mentions":
+        post["mentions"] = _list_value(value)
+    elif label == "vehicles":
+        post["vehicles"] = _list_value(value)
+    elif label == "url":
+        post["url"] = value
+
+
+def jail_index_from_pages(pages):
+    """Read labelled custody-register pages into the structured record shape."""
+    index = []
+    for page_number, lines in enumerate(pages, 1):
+        data = {}
+        for line in lines:
+            label, value = _label_value(line)
+            key = _JAIL_LABELS.get(label) if label else None
+            if not key:
+                continue
+            data[key] = _list_value(value) if key in {"aliases", "offences", "fir_numbers"} else value
+        if data.get("prisoner_id") or data.get("facility"):
+            index.append({"kind": "jail", "page": page_number, "data": data, "post_lines": []})
+    if not index:
+        raise ValueError(
+            "No jail records were found. Use 'Prisoner ID:' and 'Facility:' field labels "
+            "or upload the structured JSON export."
+        )
+    return index
+
+
+def social_index_from_pages(pages):
+    """Read labelled platform-export pages into the structured record shape."""
+    index = []
+    for page_number, lines in enumerate(pages, 1):
+        data = {}
+        posts = []
+        post_lines = []
+        current = None
+        for line_number, line in enumerate(lines, 1):
+            stripped = line.strip()
+            if stripped.startswith("Post ") and " | " in stripped:
+                parts = [part.strip() for part in stripped.split(" | ")]
+                if len(parts) < 3:
+                    continue
+                current = {"posted_at": parts[1], "text": parts[2]}
+                for extra in parts[3:]:
+                    _social_extra(current, extra)
+                posts.append(current)
+                post_lines.append(line_number)
+                continue
+            label, value = _label_value(stripped)
+            if current and label in {"location", "mentions", "vehicles", "url"}:
+                _social_extra(current, stripped)
+                continue
+            key = _SOCIAL_LABELS.get(label) if label else None
+            if key:
+                data[key] = value
+        if data.get("platform") or data.get("handle"):
+            data["posts"] = posts
+            index.append({"kind": "social", "page": page_number, "data": data, "post_lines": post_lines})
+    if not index:
+        raise ValueError(
+            "No social profiles were found. Use 'Platform:' and 'Handle:' field labels "
+            "or upload the structured JSON export."
+        )
+    return index
+
+
+def parse_upload(file_name, data, document_type="FIR"):
+    """Return (pages, structured_index).
+
+    JSON exports and labelled jail/social PDF/TXT exports produce a structured
+    index; ordinary case PDF/TXT files use the generic extraction rules.
+    """
+    suffix = Path(file_name).suffix.lower()
+    if suffix == ".json":
         try:
             payload = json.loads(data.decode("utf-8-sig"))
         except (UnicodeDecodeError, json.JSONDecodeError) as error:
             raise ValueError("JSON files must be UTF-8 encoded and valid JSON.") from error
         pages, index = structured_pages(payload)
         return pages, index
-    return parse_pages(file_name, data), None
+    pages = parse_pages(file_name, data)
+    kind = (document_type or "").strip().casefold()
+    if kind in {"jail record", "jail", "custody", "custody record"}:
+        return pages, jail_index_from_pages(pages)
+    if kind in {"social media", "social", "social profile", "social media profile"}:
+        return pages, social_index_from_pages(pages)
+    return pages, None
 
 
 def citation(doc, page, start, end, quote):
@@ -505,7 +621,7 @@ def ingest(store, file_name, data, police_station="", document_type="FIR", demo=
         if doc_id in store.documents:
             doc = store.documents[doc_id]
             return summarize(doc, store, duplicate=True)
-    pages, structured = parse_upload(file_name, data)
+    pages, structured = parse_upload(file_name, data, document_type)
     raw = "\f".join("\n".join(page) for page in pages)
     if not raw.strip():
         raise ValueError("No selectable text was found. Run OCR on scanned pages before uploading.")

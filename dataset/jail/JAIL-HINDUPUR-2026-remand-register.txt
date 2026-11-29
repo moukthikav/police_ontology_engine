@@ -1,0 +1,34 @@
+JAIL-HINDUPUR-2026 | REMAND REGISTER
+Record 1 of 2
+Prisoner ID: PR-2026-0711
+Name: Mohammed Shaik @ Shaiku
+Aliases: Shaiku, Md. Shake
+Father: Nooruddeen
+Phone: 9440199887
+Facility: Hindupur Sub-Jail
+Admission: 2026-01-15
+Release: 2026-03-01
+Status: RELEASED_ON_BAIL
+Block: C-3
+Custody: Judicial custody
+Offences: 304(2) BNS, 318(4) BNS, 66D IT Act
+FIR: FIR-042/2026, FIR-301/2026
+Remarks: Released on bail. Bail conditions recorded by the court.
+Synthetic training record. All persons, numbers and events are fictional.
+JAIL-HINDUPUR-2026 | REMAND REGISTER
+Record 2 of 2
+Prisoner ID: PR-2026-1018
+Name: Kiran @ Kittu
+Aliases: Kittu, Kiran Kumar
+Father: Rangaiah
+Phone: 9019234567
+Facility: Hindupur Sub-Jail
+Admission: 2026-08-02
+Release:
+Status: UNDER_TRIAL
+Block: B-1
+Custody: Police custody
+Offences: 303(2) BNS, 329(4) BNS
+FIR: FIR-417/2026, FIR-502/2026
+Remarks: Tempo AP 02 CD 4567 traced to a garage in Guntakal.
+Synthetic training record. All persons, numbers and events are fictional.

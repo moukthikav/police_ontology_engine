@@ -100,3 +100,22 @@ No `.env` file was read or modified.
 - The target checkout did not contain `cross_case_people.py`, `Cases.tsx` or
   `Uploads.tsx`; those were not added or imported.
 - `/api/status` already used `with store.lock:`, so no duplicate lock was added.
+
+## Additional jail/social sample datasets (follow-up)
+
+- `dataset/jail/` — three paired `.txt`/`.pdf` custody registers with labelled
+  `Prisoner ID`, `Facility`, `FIR`, custody and offence fields. The original
+  `jail_records.json` is retained.
+- `dataset/social/` — three paired `.txt`/`.pdf` platform exports with labelled
+  profile fields and posts carrying timestamps, locations, mentions, vehicles
+  and URLs. The original `social_profiles.json` is retained.
+- `services/ingestion_pipeline.py` — `parse_upload()` now accepts the selected
+  document type. Jail and social PDF/TXT uploads are converted into the same
+  structured record index used by JSON exports, so custody and social facts are
+  extracted deterministically without an LLM. Ordinary FIR PDF/TXT uploads are
+  unchanged.
+- `Uploads.tsx` — sample-data guide mentions the new PDF/TXT formats.
+- `README.md` — documents the expanded sample dataset and the document-type
+  selection requirement.
+- `tests/test_structured_uploads.py` — covers PDF/TXT parsing of jail and social
+  records and end-to-end creation of custody/social graph facts.

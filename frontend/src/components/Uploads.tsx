@@ -63,7 +63,7 @@ export default function Uploads({ complete, focus }: { complete: () => Promise<v
             onDrop={(event) => { event.preventDefault(); setDrag(false); if (!busy) select(event.dataTransfer.files[0]); }}>
             <UploadCloud size={32} />
             <strong>{file?.name ?? 'Drop a file or browse'}</strong>
-            <span>{file ? Math.ceil(file.size / 1024) + ' KB' : 'PDF, TXT or JSON · structured JSON becomes citable pages'}</span>
+            <span>{file ? Math.ceil(file.size / 1024) + ' KB' : 'PDF, TXT or JSON · labelled jail/social exports become citable pages'}</span>
           </button>
           <input ref={filePicker} type="file" accept=".pdf,.txt,.json" hidden onChange={(event) => { select(event.target.files?.[0]); event.target.value = ''; }} />
           <div className="upload-fields">
@@ -87,10 +87,10 @@ export default function Uploads({ complete, focus }: { complete: () => Promise<v
           <p>The <code>dataset</code> folder contains fictional FIRs, jail records and social profiles you can use to try the engine.</p>
           <ul>
             <li><strong>FIRs</strong> — 12-page case records, PDF and TXT.</li>
-            <li><strong>Jail records</strong> — JSON with custody dates and linked FIRs.</li>
-            <li><strong>Social profiles</strong> — JSON with posts, mentions and vehicles.</li>
+            <li><strong>Jail records</strong> — PDF/TXT custody registers or JSON with custody dates and linked FIRs.</li>
+            <li><strong>Social profiles</strong> — PDF/TXT platform exports or JSON with posts, mentions and vehicles.</li>
           </ul>
-          <p>All sample data is invented. Structured JSON records keep their page numbers and verbatim quotes so every extracted fact remains citable.</p>
+          <p>All sample data is invented. Structured JSON and labelled PDF/TXT exports keep their page numbers and verbatim quotes so every extracted fact remains citable.</p>
         </aside>
       </div>
 

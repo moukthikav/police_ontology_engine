@@ -27,6 +27,16 @@ npm.cmd run dev
 
 Open [http://localhost:5173](http://localhost:5173). Interactive API documentation is available at [http://localhost:8000/docs](http://localhost:8000/docs). The backend downloads all-MiniLM-L6-v2 on first launch and caches it in `.model-cache`. Set the SEED_DEMO environment variable to true to load four fictional records and a candidate identity review on an empty store. Use **Sample PDF** to download a two-page upload example, or use the fictional records in the sample-firs folder.
 
+## Sample data
+
+All sample records are fictional.
+
+- `dataset/firs/` — eight FIRs as paired `.txt` and `.pdf` files.
+- `dataset/jail/` — six custody records as JSON, plus three paired `.txt`/`.pdf` custody registers.
+- `dataset/social/` — five profiles as JSON, plus three paired `.txt`/`.pdf` platform exports.
+
+When uploading a jail or social PDF/TXT file, choose the matching document type (**Jail Record** or **Social Media**). Labelled fields such as `Prisoner ID:`, `Facility:`, `Platform:` and `Handle:` are parsed deterministically into the same custody/social graph as the JSON exports. Scanned PDFs still need OCR before upload.
+
 ## Configuration
 
 Add your own OpenRouter API key to the local environment file if you want model-assisted extraction and answers.

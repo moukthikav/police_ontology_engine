@@ -1,0 +1,51 @@
+JAIL-ANANTAPUR-2026 | CUSTODY REGISTER
+Record 1 of 3
+Prisoner ID: PR-2025-0417
+Name: Suresh @ Suri
+Aliases: Suri, Suresh Kumar
+Father: Venkatappa
+Phone: 9848011223
+Facility: Anantapur District Jail
+Admission: 2026-07-18
+Release:
+Status: UNDER_TRIAL
+Block: B-2
+Custody: Judicial custody
+Offences: 309(4) BNS, 305 BNS, 331(4) BNS, 303(2) BNS, 317(2) BNS
+FIR: FIR-104/2025, FIR-219/2025, FIR-417/2026, FIR-617/2026
+Remarks: Transferred from Hindupur Sub-Jail. Earlier remand in FIR-104/2025.
+Synthetic training record. All persons, numbers and events are fictional.
+JAIL-ANANTAPUR-2026 | CUSTODY REGISTER
+Record 2 of 3
+Prisoner ID: PR-2026-0632
+Name: Ramesh @ Koti
+Aliases: Koti, Ramesh Koti
+Father: Ramaiah
+Phone: 9701234567
+Facility: Anantapur District Jail
+Admission: 2026-06-03
+Release:
+Status: UNDER_TRIAL
+Block: A-1
+Custody: Judicial custody
+Offences: 304(2) BNS, 329(4) BNS, 308(2) BNS, 303(2) BNS, 115(2) BNS
+FIR: FIR-042/2026, FIR-088/2026, FIR-417/2026, FIR-502/2026
+Remarks: Earlier remand in FIR-042/2026 and FIR-088/2026.
+Synthetic training record. All persons, numbers and events are fictional.
+JAIL-ANANTAPUR-2026 | CUSTODY REGISTER
+Record 3 of 3
+Prisoner ID: PR-2026-0844
+Name: Imran Basha
+Aliases: Imran, Imran Bhai
+Father: Abdul Basha
+Phone: 9550123456
+Facility: Anantapur District Jail
+Admission: 2026-03-11
+Release:
+Status: UNDER_TRIAL
+Block: D-1
+Custody: Judicial custody
+Offences: 318(4) BNS, 319(2) BNS, 66D IT Act
+FIR: FIR-301/2026
+Remarks: Devices seized and sent for forensic examination.
+Synthetic training record. All persons, numbers and events are fictional.

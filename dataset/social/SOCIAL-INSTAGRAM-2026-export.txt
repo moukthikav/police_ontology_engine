@@ -1,0 +1,45 @@
+SOCIAL-INSTAGRAM-2026 | PLATFORM EXPORT
+Profile 1 of 2
+Platform: Instagram
+Handle: @suri_nightrider
+Display name: Suri
+Owner: Suresh @ Suri
+Phone: 9848011223
+Email: suri.nightrider@example.com
+Created: 2023-04-11
+Post 1 | 2025-06-10T20:15:00+05:30 | Night ride to Gollapalli. Pulsar running smooth. #NH44 | vehicles: AP 02 AB 1234
+location: Gollapalli Cross, NH-44
+url: https://social.example/@suri_nightrider/p/1001
+Post 2 | 2025-12-30T21:10:00+05:30 | Year end party at the farmhouse. Old friends only.
+location: Gollapalli village
+mentions: Ramesh @ Koti, Venkatesh @ Venky
+url: https://social.example/@suri_nightrider/p/1005
+Post 3 | 2026-04-18T22:55:00+05:30 | Loading up for the weekend. | vehicles: AP 02 AB 1234
+location: Gollapalli Cross, NH-44
+url: https://social.example/@suri_nightrider/p/1006
+Post 4 | 2026-07-10T23:20:00+05:30 | Generator? Never heard of it. | vehicles: AP 02 AB 1234
+location: Penukonda service road
+url: https://social.example/@suri_nightrider/p/1008
+Synthetic training record. All persons, numbers and events are fictional.
+SOCIAL-INSTAGRAM-2026 | PLATFORM EXPORT
+Profile 2 of 2
+Platform: Instagram
+Handle: @shaiku_deals
+Display name: Shaiku Deals
+Owner: Mohammed Shaik @ Shaiku
+Phone: 9440199887
+Email: shaiku.deals@example.com
+Created: 2022-06-18
+Post 1 | 2025-11-20T12:30:00+05:30 | iPhone accessories wholesale. DM for rates.
+location: Dharmavaram
+url: https://social.example/@shaiku_deals/p/3001
+Post 2 | 2026-01-07T18:45:00+05:30 | Dharmavaram market run. Quick pickup. | vehicles: AP 39 KT 7788
+location: Dharmavaram market road
+url: https://social.example/@shaiku_deals/p/3003
+Post 3 | 2026-02-20T13:25:00+05:30 | Deposits open. UPI only. Limited slots.
+mentions: Imran Basha, Sadiq @ Sadi
+url: https://social.example/@shaiku_deals/p/3005
+Post 4 | 2026-06-01T16:20:00+05:30 | Back to business.
+location: Anantapur
+url: https://social.example/@shaiku_deals/p/3008
+Synthetic training record. All persons, numbers and events are fictional.
